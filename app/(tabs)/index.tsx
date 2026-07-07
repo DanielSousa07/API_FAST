@@ -54,7 +54,7 @@ export default function App() {
 
             <Image
               source={{
-                uri: "https://cdn-icons-png.flaticon.com/512/2232/2232688.png",
+                uri: "https://cdn-icons-png.flaticon.com/512/3389/3389081.png",
               }}
               style={styles.bannerImage}
             />
@@ -78,24 +78,24 @@ export default function App() {
           </ScrollView>
 
           <BookCard
-            image="https://cdn-icons-png.flaticon.com/512/2721/2721264.png"
-            title="Lógica de Programação"
-            author="Edécio Fernando Iepsen"
+            image="https://cdn-icons-png.flaticon.com/512/1126/1126012.png"
+            title="React Native Em Ação"
+            author="Nader Dabit"
+            rating="4.9"
+          />
+
+          <BookCard
+            image="https://cdn-icons-png.flaticon.com/512/3069/3069819.png"
+            title="Libras: Conhecimento Além das Mãos"
+            author="Tanya A. Felipe"
             rating="4.8"
           />
 
           <BookCard
-            image="https://cdn-icons-png.flaticon.com/512/4248/4248443.png"
-            title="Banco de Dados"
-            author="Elmasri / Navathe"
-            rating="4.6"
-          />
-
-          <BookCard
-            image="https://cdn-icons-png.flaticon.com/512/2920/2920349.png"
-            title="Engenharia de Software"
-            author="Ian Sommerville"
-            rating="4.7"
+            image="https://cdn-icons-png.flaticon.com/512/806/806130.png"
+            title="A Arte do Game Design"
+            author="Jesse Schell"
+            rating="5.0"
           />
         </ScrollView>
 
@@ -176,14 +176,14 @@ const styles = StyleSheet.create({
   logo: {
     fontSize: 22,
     fontWeight: "900",
-    color: DARK_GREEN,
+    color: DARK_PRIMARY,
     marginBottom: 8,
   },
 
   title: {
     fontSize: 30,
     fontWeight: "900",
-    color: GREEN,
+    color: PRIMARY,
   },
 
   subtitle: {
@@ -196,7 +196,7 @@ const styles = StyleSheet.create({
     width: 46,
     height: 46,
     borderRadius: 23,
-    backgroundColor: GREEN,
+    backgroundColor: PRIMARY,
     justifyContent: "center",
     alignItems: "center",
   },
@@ -208,7 +208,7 @@ const styles = StyleSheet.create({
   searchBox: {
     height: 58,
     borderWidth: 1.5,
-    borderColor: GREEN,
+    borderColor: PRIMARY,
     borderRadius: 30,
     flexDirection: "row",
     alignItems: "center",
@@ -227,7 +227,7 @@ const styles = StyleSheet.create({
   },
 
   banner: {
-    backgroundColor: GREEN,
+    backgroundColor: PRIMARY,
     borderRadius: 18,
     padding: 20,
     minHeight: 180,
@@ -266,7 +266,7 @@ const styles = StyleSheet.create({
   },
 
   bannerButtonText: {
-    color: GREEN,
+    color: PRIMARY,
     fontSize: 15,
     fontWeight: "800",
   },
@@ -291,7 +291,7 @@ const styles = StyleSheet.create({
   },
 
   seeAll: {
-    color: GREEN,
+    color: PRIMARY,
     fontSize: 16,
     fontWeight: "800",
   },
@@ -312,7 +312,7 @@ const styles = StyleSheet.create({
   },
 
   categoryActive: {
-    backgroundColor: GREEN,
+    backgroundColor: PRIMARY,
     color: "#FFFFFF",
   },
 
@@ -365,13 +365,13 @@ const styles = StyleSheet.create({
 
   rating: {
     fontSize: 15,
-    color: GREEN,
+    color: PRIMARY,
     fontWeight: "900",
     marginRight: 16,
   },
 
   dot: {
-    color: GREEN,
+    color: PRIMARY,
     fontSize: 18,
     marginRight: 6,
   },
@@ -383,7 +383,7 @@ const styles = StyleSheet.create({
 
   arrow: {
     fontSize: 40,
-    color: GREEN,
+    color: PRIMARY,
     fontWeight: "300",
     marginLeft: 8,
   },
@@ -415,7 +415,7 @@ const styles = StyleSheet.create({
   },
 
   navIconActive: {
-    color: GREEN,
+    color: PRIMARY,
   },
 
   navLabel: {
@@ -425,7 +425,7 @@ const styles = StyleSheet.create({
   },
 
   navLabelActive: {
-    color: GREEN,
+    color: PRIMARY,
     fontWeight: "900",
   },
 });
