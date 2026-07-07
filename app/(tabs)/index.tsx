@@ -71,10 +71,10 @@ export default function App() {
             style={styles.categoryScroll}
           >
             <Text style={[styles.category, styles.categoryActive]}>Todos</Text>
+            <Text style={styles.category}>Dev Mobile</Text>
+            <Text style={styles.category}>Acessibilidade (Libras)</Text>
+            <Text style={styles.category}>Jogos de Tabuleiro</Text>
             <Text style={styles.category}>Tecnologia</Text>
-            <Text style={styles.category}>Educação</Text>
-            <Text style={styles.category}>Ciências</Text>
-            <Text style={styles.category}>Gestão</Text>
           </ScrollView>
 
           <BookCard
